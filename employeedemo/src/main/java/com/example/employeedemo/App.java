@@ -51,8 +51,8 @@ public class App {
 ////        // UPDATE
 ////
         dao.updateEmployee(
-                105,
-                "Logistics"
+                107,
+                "LogFiles"
         );
 
         System.out.println("Updated Successfully");
